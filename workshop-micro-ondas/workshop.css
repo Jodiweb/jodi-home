@@ -229,6 +229,17 @@ h1 em {
   font-weight: 700;
   margin-top: 9px;
 }
+.hero-lab-link {
+  display: inline-block;
+  margin-top: 10px;
+  padding-block: 5px;
+  color: var(--on-blue-text);
+  font-size: 14px;
+  text-underline-offset: 4px;
+}
+.hero-lab-link:focus-visible {
+  outline-color: var(--jodi-white);
+}
 .hero-visual {
   min-width: 0;
   margin-inline: -6px;
@@ -1060,4 +1071,56 @@ body:has(.registration-dialog[open]) {
   .section-copy-mobile { display: inline; }
   .authority-brand { justify-self: center; }
   .authority-registration p { font-size: 16px; }
+}
+
+.lab-offer {
+  padding-block: clamp(38px, 6vw, 68px);
+  color: var(--jodi-white);
+  background: var(--jodi-gradient-dark);
+}
+.lab-offer-inner {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: clamp(24px, 5vw, 66px);
+}
+.lab-offer-location {
+  color: var(--jodi-pale-blue);
+  font-size: 14px;
+  font-weight: 700;
+}
+.lab-offer h2 {
+  margin-block: 8px 12px;
+  font-size: clamp(26px, 3.2vw, 42px);
+  line-height: 1.13;
+  letter-spacing: -0.025em;
+}
+.lab-offer-details {
+  display: inline-block;
+  margin-top: 12px;
+  padding-block: 5px;
+  font-weight: 700;
+  text-underline-offset: 4px;
+}
+.lab-offer-details:focus-visible {
+  outline-color: var(--jodi-white);
+}
+.lab-offer-reservation {
+  padding: clamp(16px, 3vw, 28px);
+  border: 1px solid #7197b7;
+  border-radius: var(--jodi-radius);
+  background: #002f56;
+}
+.lab-offer-reservation p {
+  margin-top: 12px;
+  color: var(--on-blue-text);
+  font-size: 16px;
+}
+.lab-offer-reservation strong {
+  color: var(--jodi-white);
+}
+@media (max-width: 720px) {
+  .lab-offer-inner {
+    grid-template-columns: 1fr;
+  }
 }

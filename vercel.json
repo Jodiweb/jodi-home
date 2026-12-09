@@ -3,6 +3,7 @@
   "rewrites": [
     { "source": "/links", "destination": "/links.html" },
     { "source": "/workshop", "destination": "/workshop-micro-ondas/index.html" },
+    { "source": "/jodi-lab", "destination": "/jodi-lab/index.html" },
     { "source": "/workshop_obrigado", "destination": "/workshop-micro-ondas/obrigado.html" }
   ],
   "redirects": [

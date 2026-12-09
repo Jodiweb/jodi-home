@@ -72,8 +72,8 @@ img { display: block; max-width: 100%; height: auto; }
 .brand { display: block; flex: 0 0 auto; }
 .brand img { width: 104px; height: 64px; object-fit: cover; }
 .header-inner nav { display: flex; align-items: center; gap: clamp(18px, 3vw, 44px); }
-.header-inner nav a, .site-footer a { text-decoration: none; }
-.header-inner nav a:hover, .site-footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.header-inner nav a { text-decoration: none; }
+.header-inner nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
 
 .workshop-link {
   display: inline-flex;
